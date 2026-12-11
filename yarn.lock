@@ -1840,20 +1840,20 @@
   resolved "https://registry.yarnpkg.com/@sinclair/typebox/-/typebox-0.27.10.tgz#beefe675f1853f73676aecc915b2bd2ac98c4fc6"
   integrity sha512-MTBk/3jGLNB2tVxv6uLlFh1iu64iYOQ2PbdOSK3NW8JZsmlaOh2q6sdtKowBhfw8QFLmYNzTW4/oK4uATIi6ZA==
 
-"@sincpro/client-framework@^1.11.0":
-  version "1.11.0"
-  resolved "https://registry.yarnpkg.com/@sincpro/client-framework/-/client-framework-1.11.0.tgz#b7ca6d8d6e16b3687610130c75476d55bcc6eebf"
-  integrity sha512-wWjbINt+FCcDMRxDIji47vwVNCbG/pcH95tDlRDwgE8R06reU9Oj2BaeP6UzLcp5TYqu7X/h5vIp3v90lwrkZQ==
+"@sincpro/client-framework@^3.12.1":
+  version "3.12.1"
+  resolved "https://registry.yarnpkg.com/@sincpro/client-framework/-/client-framework-3.12.1.tgz#241151a21418e431bfee82cb7737061592b546b5"
+  integrity sha512-ttaTyboVZcTRKJMZYnIcF0cSIVMWmhs8ta1mXsTrHMqzBFjvRyCIM1rZUCeM/efDsoze3pEy2WTwG1/cSWW/Fw==
 
-"@sincpro/criteria-react@^2.1.0":
-  version "2.2.0"
-  resolved "https://registry.yarnpkg.com/@sincpro/criteria-react/-/criteria-react-2.2.0.tgz#09d7387d190b3a1a6966daf0b8924791c55a05a1"
-  integrity sha512-D+YpHoVJHB3QrEnfYa6las4DY3tX7Vd2dRFg0IDVVJ5EHoeF7VdpEaBoCXuSwmD+XtuIe5d7a2yh+bHXnF1bsQ==
+"@sincpro/criteria-react@^2.1.0", "@sincpro/criteria-react@^2.8.1":
+  version "2.8.1"
+  resolved "https://registry.yarnpkg.com/@sincpro/criteria-react/-/criteria-react-2.8.1.tgz#4064ff2de6b8e86174e6e8044c863010900c664e"
+  integrity sha512-WWahVRC3/5PH2DE7obS6NrekiWIGGsiAk+098ZzVIkxHQfXJEX94rnyzyAidTSo3QypWZxLZuZz2MeQSN2to5w==
 
-"@sincpro/criteria@^2.1.0", "@sincpro/criteria@^2.2.0":
-  version "2.2.0"
-  resolved "https://registry.yarnpkg.com/@sincpro/criteria/-/criteria-2.2.0.tgz#2450593d2651083c0dcc82595b647825e745b0b0"
-  integrity sha512-scvGl9/S7bLorMJsLDTO9efgqQo0kz9YZRVOh0ZXbJxzzauZCoi9NPtrtLzZ0sZwDTyYPmF3lOs0vJg5hIqKtQ==
+"@sincpro/criteria@^2.1.0", "@sincpro/criteria@^2.8.1":
+  version "2.8.1"
+  resolved "https://registry.yarnpkg.com/@sincpro/criteria/-/criteria-2.8.1.tgz#b8ba38a470a0038b9b737407d83d5a1c24eb105f"
+  integrity sha512-cqmwIKU1vooMsbgU8km7zGS+GaB9E5owar/fEGDC8I5zf4Z2L2JSAR1ELCI0CRwuxQX+VsAZrXhzfEj9+Ov9ug==
 
 "@sincpro/mobile-odoo@^2.4.0":
   version "2.4.0"
