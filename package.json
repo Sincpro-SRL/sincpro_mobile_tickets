@@ -30,8 +30,8 @@
     "@react-navigation/native-stack": "^7.3.0",
     "@sentry/react-native": "~8.28.0",
     "@shopify/flash-list": "2.3.2",
-    "@sincpro/client-framework": "^1.11.0",
-    "@sincpro/criteria": "^2.2.0",
+    "@sincpro/client-framework": "^3.12.1",
+    "@sincpro/criteria": "^2.8.1",
     "@sincpro/mobile": "^3.0.0",
     "@sincpro/mobile-odoo": "^2.4.0",
     "@sincpro/mobile-ui": "^3.5.0",
@@ -111,6 +111,7 @@
     "@sincpro/mobile": "^3.0.0",
     "@sincpro/mobile-ui": "^3.5.0",
     "@sincpro/mobile-odoo": "^2.4.0",
-    "@sincpro/criteria": "^2.2.0"
+    "@sincpro/criteria": "^2.8.1",
+    "@sincpro/criteria-react": "^2.8.1"
   }
 }
